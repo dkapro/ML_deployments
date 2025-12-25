@@ -1,0 +1,73 @@
+name: run1
+run_id: commands[0]
+env SSL_CERT_FILE: C:\anaconda3\envs\ml_deployment\Library\ssl\cacert.pem
+env USERPROFILE: C:\Users\user
+env SYSTEMROOT: C:\WINDOWS
+env PATHEXT: .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+env PROGRAMFILES(X86): C:\Program Files (x86)
+env PROCESSOR_ARCHITECTURE: AMD64
+env NUMBER_OF_PROCESSORS: 16
+env COMSPEC: C:\WINDOWS\system32\cmd.exe
+env PROGRAMFILES: C:\Program Files
+env TMP: C:\Users\user\AppData\Local\Temp
+env TEMP: C:\Users\user\AppData\Local\Temp
+env SYSTEMDRIVE: C:
+env PROGRAMDATA: C:\ProgramData
+env PATH: C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox\test_app\Scripts;C:\anaconda3\envs\ml_deployment;C:\anaconda3\envs\ml_deployment\Library\mingw-w64\bin;C:\anaconda3\envs\ml_deployment\Library\usr\bin;C:\anaconda3\envs\ml_deployment\Library\bin;C:\anaconda3\envs\ml_deployment\Scripts;C:\anaconda3\envs\ml_deployment\bin;C:\anaconda3\condabin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\Docker\Docker\resources\bin;C:\Users\user\AppData\Local\Programs\Python\Launcher;C:\Users\user\AppData\Local\Microsoft\WindowsApps;.
+env PYTHONHASHSEED: 662
+env PIP_DISABLE_PIP_VERSION_CHECK: 1
+env PYTHONIOENCODING: utf-8
+env PYTHONPATH: .
+env TOX_ENV_NAME: run1
+env TOX_WORK_DIR: C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox
+env TOX_ENV_DIR: C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox\test_app
+env VIRTUAL_ENV: C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox\test_app
+env COLUMNS: 228
+env LINES: 18
+metadata pid: 21684
+cwd: C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api
+allow: C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox\test_app\Scripts\*
+cmd: python app/main.py
+exit_code: 3221225786
+INFO:     ::1:53936 - "GET / HTTP/1.1" 200 OK
+INFO:     ::1:53936 - "GET /docs HTTP/1.1" 200 OK
+INFO:     ::1:53936 - "GET /api/v1/openapi.json HTTP/1.1" 200 OK
+INFO:     ::1:53936 - "POST /api/v1/predict HTTP/1.1" 200 OK
+
+standard error:
+2025-12-22 19:22:55.764 | WARNING  | __main__:<module>:52 - Running in development mode. Do not run like this in production
+INFO:     Started server process [20764]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://localhost:8001 (Press CTRL+C to quit)
+2025-12-22 19:23:02.338 | INFO     | app.api:predict:34 - Making prediction on inputs: [HouseDataInputSchema(Alley=None, BedroomAbvGr=2, BldgType='1Fam', BsmtCond='TA', BsmtExposure='No', BsmtFinSF1=468.0, BsmtFinSF2=144.0, BsmtFinType1='Rec', BsmtFinType2='LwQ', BsmtFullBath=0.0, BsmtHalfBath=0.0, BsmtQual='TA', BsmtUnfSF=270.0, CentralAir='Y', Condition1='Feedr', Condition2='Norm', Electrical='SBrkr', EnclosedPorch=0, ExterCond='TA', ExterQual='TA', Exterior1st='VinylSd', Exterior2nd='VinylSd', Fence='MnPrv', FireplaceQu=None, Fireplaces=0, Foundation='CBlock', FullBath=1, Functional='Typ', GarageArea=730.0, GarageCars=1.0, GarageCond='TA', GarageFinish='Unf', GarageQual='TA', GarageType='Attchd', GarageYrBlt=1961.0, GrLivArea=896, HalfBath=0, Heating='GasA', HeatingQC='TA', HouseStyle='1Story', Id=None, KitchenAbvGr=1, KitchenQual='TA', LandContour='Lvl', LandSlope='Gtl', LotArea=11622, LotConfig='Inside', LotFrontage=80.0, LotShape='Reg', LowQualFinSF=0, MSSubClass=20, MSZoning='RH', MasVnrArea=0.0, MasVnrType='None', MiscFeature=None, MiscVal=0, MoSold=6, Neighborhood='NAmes', OpenPorchSF=0, OverallCond=6, OverallQual=5, PavedDrive='Y', PoolArea=0, PoolQC=None, RoofMatl='CompShg', RoofStyle='Gable', SaleCondition='Normal', SaleType='WD', ScreenPorch=120, Street='Pave', TotRmsAbvGrd=5, TotalBsmtSF=882.0, Utilities='AllPub', WoodDeckSF=140, YearBuilt=1961, YearRemodAdd=1961, YrSold=2010, FirstFlrSF=896, SecondFlrSF=0, ThreeSsnPorch=None)]
+2025-12-22 19:23:02.392 | INFO     | app.api:predict:41 - Prediction results: [113422.55344864173]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20764]
+Traceback (most recent call last):
+  File "C:\anaconda3\envs\ml_deployment\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\anaconda3\envs\ml_deployment\Lib\asyncio\base_events.py", line 650, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\app\main.py", line 55, in <module>
+    uvicorn.run(app, host="localhost", port=8001,log_level="debug")
+  File "C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox\test_app\Lib\site-packages\uvicorn\main.py", line 575, in run
+    server.run()
+  File "C:\KS_AI_JLR_18\ML_deployments\serve_and_deploy_via_REST_API\houseprice_api\.tox\test_app\Lib\site-packages\uvicorn\server.py", line 65, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\anaconda3\envs\ml_deployment\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\anaconda3\envs\ml_deployment\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
