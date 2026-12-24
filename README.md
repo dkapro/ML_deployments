@@ -13,7 +13,7 @@ The main example predicts **house sale prices** (Lasso regression). A second exa
 | `production_model_package/` | House price model as an installable Python package |
 | `serve_and_deploy_via_REST_API/` | FastAPI service that serves the model |
 | `deploying_with_containers/` | The same API with a Dockerfile, plus a copy of the model package for publishing |
-| `Titanic_dataset/` | Titanic model package (see [Known issues](#known-issues)) |
+| `Titanic_dataset/` | Titanic model package |
 | `.circleci/` | CI/CD pipeline |
 
 **New here?** Follow the Quick start: you will have a working API on your computer.
@@ -74,7 +74,7 @@ Response:
 }
 ```
 
-(The number is shortened here.) Send all the house fields, as in the example. A request with only a few fields returns a server error.
+(The number is shortened here.) Send all the house fields, as in the example. A request without the required fields returns error `422`.
 
 ## How the model works
 
@@ -146,13 +146,8 @@ The image installs the model from a private package index, so you need your own 
 ```bash
 cd deploying_with_containers
 docker build --build-arg PIP_EXTRA_INDEX_URL="<your-index-url>" -t houseprice-api .
-docker run -p 8001:8001 -e PORT=8001 houseprice-api
+docker run -p 8001:8001 houseprice-api
 ```
-
-## Known issues
-
-- **Titanic package:** prediction fails with an `ImportError`. In `classification_model/processing/validation.py`, rename `validat_inputs` to `validate_inputs`.
-- **`tox` does not run model tests:** the model `tox.ini` files use `command =` instead of `commands =`. Use the manual steps above.
 
 ## Tech stack
 

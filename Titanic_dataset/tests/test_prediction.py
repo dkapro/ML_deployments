@@ -1,11 +1,7 @@
-import sys
-
 import numpy as np
 from sklearn.metrics import accuracy_score
 
 from classification_model.predict import make_prediction
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 
 def test_make_prediction(sample_input_data):

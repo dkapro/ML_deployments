@@ -1,7 +1,3 @@
-import sys
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\serve_and_deploy_via_REST_API\\houseprice_api\\")
-
 import json
 from typing import Any
 import numpy as np
@@ -10,7 +6,9 @@ from fastapi import APIRouter,HTTPException
 from fastapi.encoders import jsonable_encoder
 from loguru import logger
 from regression_model import __version__ as model_version
+from regression_model.config.core import config
 from regression_model.predict import make_prediction
+from regression_model.processing.validation import drop_na_inputs
 
 from app import __version__, schemas
 from app.config import settings
@@ -32,11 +30,16 @@ async def predict(input_data: schemas.MultipleHouseDataInputs) -> Any:
 
     input_df = pd.DataFrame(jsonable_encoder(input_data.inputs))
     logger.info(f"Making prediction on inputs: {input_data.inputs}")
+
+    features = config.model_config.features
+    if input_df.empty or drop_na_inputs(input_data=input_df[features]).empty:
+        raise HTTPException(status_code=422, detail="No row has all the required fields")
+
     results = make_prediction(input_data=input_df.replace({np.nan: None}))
     if results['errors'] is not None:
         logger.warning(f"Prediction validation error: {results.get('errors')}")
 
-        raise HTTPException(status_code=200, detail=json.loads(results['errors']))
+        raise HTTPException(status_code=422, detail=json.loads(results['errors']))
 
     logger.info(f"Prediction results: {results.get('predictions')}")
 

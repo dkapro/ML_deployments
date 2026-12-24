@@ -1,9 +1,5 @@
-import sys
-
 from classification_model.config.core import config
 from classification_model.processing.features import ExtractLetterTransformer
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 
 def test_temporal_variable_transformer(sample_input_data):

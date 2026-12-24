@@ -14,7 +14,7 @@ _price_pipe=  load_pipeline(file_name=pipeline_file_name)
 def make_prediction(*, input_data: typing.Union[pd.DataFrame, dict]) -> dict:
     data = pd.DataFrame(input_data)
     validated_data, errors = validate_inputs(input_data=data)
-    results={
+    results: typing.Dict[str, typing.Any] = {
         "predictions": None,
         "version": _version,
         "errors":  errors

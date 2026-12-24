@@ -1,4 +1,3 @@
-import sys
 from pathlib import Path
 from typing import Optional, Sequence
 
@@ -6,8 +5,6 @@ from pydantic import BaseModel
 from strictyaml import YAML, load
 
 import classification_model
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 PACKAGE_ROOT = Path(classification_model.__file__).resolve().parent
 ROOT = PACKAGE_ROOT.parent

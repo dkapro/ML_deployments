@@ -1,7 +1,3 @@
-import sys
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\production_model_package\\")
-
 from typing import List, Optional, Tuple
 
 import numpy as np

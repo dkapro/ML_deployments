@@ -52,7 +52,7 @@ jobs:
             - run:
                 name: Build and Dockerfile
                 command: |
-                    cd deploying_with_containers && railway up --detach -- service 819b6a5e-febe-44ab-8302-d31829a1613f
+                    cd deploying_with_containers && railway up --detach --service 819b6a5e-febe-44ab-8302-d31829a1613f
 
     test_and_upload_regression_model:
         <<: *defaults

@@ -1,7 +1,3 @@
-import sys
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\serve_and_deploy_via_REST_API\\houseprice_api\\")
-
 from typing import Generator
 import pandas as pd
 import pytest

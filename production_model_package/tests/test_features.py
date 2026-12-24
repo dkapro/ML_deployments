@@ -1,7 +1,3 @@
-import sys
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\production_model_package\\")
-
 from regression_model.config.core import config
 from regression_model.processing.features import TemporalVariableTransformer
 

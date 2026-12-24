@@ -1,6 +1,5 @@
 import logging
 import re
-import sys
 from pathlib import Path
 from typing import Any, List, Union
 
@@ -11,8 +10,6 @@ from sklearn.pipeline import Pipeline
 
 from classification_model import __version__ as _version
 from classification_model.config.core import DATASET_DIR, TRAINED_MODEL_DIR, config
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 logger = logging.getLogger(__name__)
 
