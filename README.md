@@ -140,7 +140,6 @@ To run it in your own fork, set these environment variables in CircleCI:
 | `RAILWAY_TOKEN` | Deploying to Railway |
 
 ## Docker
-
 The image installs the model from a private package index, so you need your own index URL:
 
 ```bash
