@@ -1,5 +1,3 @@
-import sys
-
 from feature_engine.encoding import OneHotEncoder, RareLabelEncoder
 from feature_engine.imputation import (
     AddMissingIndicator,
@@ -12,8 +10,6 @@ from sklearn.preprocessing import StandardScaler
 
 from classification_model.config.core import config
 from classification_model.processing.features import ExtractLetterTransformer
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 titanic_pipe = Pipeline(
     steps=[

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.tox/
+.idea/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.log
+.env

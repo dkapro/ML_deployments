@@ -1,6 +1,3 @@
-import sys
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\production_model_package\\")
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 

@@ -1,4 +1,3 @@
-import sys
 import typing as t
 
 import pandas as pd
@@ -7,8 +6,6 @@ from classification_model import __version__ as _version
 from classification_model.config.core import config
 from classification_model.processing.data_manager import load_pipeline
 from classification_model.processing.validation import validate_inputs
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 
 pipeline_file_name = f"{config.app_config.pipeline_save_file}{_version}.pkl"

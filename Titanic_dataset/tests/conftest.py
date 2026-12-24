@@ -1,13 +1,9 @@
 import logging
-import sys
-
 import pytest
 from sklearn.model_selection import train_test_split
 
 from classification_model.config.core import config
 from classification_model.processing.data_manager import _load_raw_dataset
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 logger = logging.getLogger(__name__)
 

@@ -1,9 +1,5 @@
 import logging
-import sys
-
 from classification_model.config.core import PACKAGE_ROOT, config
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
 logging.getLogger(config.app_config.package_name).addHandler(logging.NullHandler())
 

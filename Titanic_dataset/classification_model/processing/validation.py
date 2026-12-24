@@ -1,4 +1,3 @@
-import sys
 from typing import List, Optional, Tuple, Union
 
 import numpy as np
@@ -8,10 +7,8 @@ from pydantic import BaseModel, ValidationError
 from classification_model.config.core import config
 from classification_model.processing.data_manager import pre_pipeline_preparation
 
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\Titanic_dataset\\")
 
-
-def validat_inputs(*, input_data: pd.DataFrame) -> Tuple[pd.DataFrame, Optional[dict]]:
+def validate_inputs(*, input_data: pd.DataFrame) -> Tuple[pd.DataFrame, Optional[dict]]:
     pre_processed = pre_pipeline_preparation(dataframe=input_data)
 
     validated_data = pre_processed[config.model_config.features].copy()

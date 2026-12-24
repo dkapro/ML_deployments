@@ -87,7 +87,7 @@ class MultipleHouseDataInputs(BaseModel):
                         "WoodDeckSF": 140,
                         "OpenPorchSF": 0,
                         "EnclosedPorch": 0,
-                        "ThreeSsnPortch": 0,
+                        "ThreeSsnPorch": 0,
                         "ScreenPorch": 120,
                         "PoolArea": 0,
                         "PoolQC": None,

@@ -1,7 +1,4 @@
-import sys
 from os import remove
-
-sys.path.append("C:\\KS_AI_JLR_18\\ML_deployments\\production_model_package\\")
 
 import typing as t
 from pathlib import Path
